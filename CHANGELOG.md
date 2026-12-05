@@ -8,6 +8,8 @@
 - Блокнот Julia с обработкой данных, кластеризацией, PCA, регрессией и моделированием цены акции.
 - Исходники Quarto, отчёт в PDF и DOCX, презентация в PDF и HTML.
 
+[1.4.0]: https://github.com/umednazarmamadov/2026-2--study--computer-practice/compare/v1.3.0...v1.4.0
+
 ## [1.3.0] - 2026-11-22
 
 ### Added
